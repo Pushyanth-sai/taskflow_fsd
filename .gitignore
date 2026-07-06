@@ -1,0 +1,20 @@
+# Java / Maven backend
+TaskFlowBackend/target/
+TaskFlowBackend/.mvn/
+*.class
+
+# Node / React frontend
+taskflow-frontend/node_modules/
+taskflow-frontend/dist/
+taskflow-frontend/.vite/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+
+# Environment secrets
+.env
